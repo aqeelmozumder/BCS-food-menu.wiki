@@ -9,15 +9,14 @@ Whether you're looking to make a small change, troubleshoot an issue, or underst
 
 ## Table of Contents
 
-- [Architecture Overview](#architecture-overview)  
+- Architecture Overview  
   Learn about the overall structure of the application, from the frontend modules to the backend services.
 
-- [Data Flow & Firestore](#data-flow--firestore)  
+- Data Flow & Firestore  
   Dive deep into how menu data is structured, stored, and moved between the user's browser and the database.
 
-- [Xibo Integration Guide](#xibo-integration-guide)  
+- Xibo Integration Guide  
   A practical guide for setting up and managing the menu views on the Xibo digital signage players.
 
-- [Deployment](#deployment)  
+- Deployment  
   Understand how the project is deployed and how to troubleshoot common deployment issues.
-
